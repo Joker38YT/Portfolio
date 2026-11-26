@@ -20,7 +20,7 @@
 
 .projet-header {
     padding: 15px 20px;
-    font-size: 1.2rem;
+    font-size: 2rem;
     text-transform: uppercase;
     letter-spacing: 2px;
     font-weight: bold;
@@ -29,7 +29,7 @@
 .projet-details {
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
+    align-items: stretch; 
     max-height: 0; 
     opacity: 0;
     padding: 0 20px;
@@ -39,7 +39,7 @@
 .projet-description {
     flex: 1;
     padding-right: 20px;
-    font-size: 1.1rem;
+    font-size: 1.4rem;
     line-height: 1.5;
     color: #cccccc; 
 }
@@ -54,9 +54,12 @@
     flex-wrap: wrap;
     gap: 10px;
     justify-content: flex-end;
+    align-content: flex-start;
     flex: 1;
     max-width: 50%;
+    position: relative;
 }
+
 
 .projet-img {
     max-width: 400px;
@@ -65,13 +68,20 @@
     border: 2px solid var(--clr-cyan); 
     border-radius: 4px;
     box-shadow: 0 0 10px rgba(0, 187, 221, 0.1);
-    margin-top: 10px;
-    cursor:default;
+    transition: all 0.3s ease;
 }
 
-
-.projet-img:hover {
-    transform: scale(1.1);
+.projet-img:active {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    z-index: 10;
+    object-fit: cover;
+    margin-top: 0;
+    
 }
 
 .grid-2x2 {

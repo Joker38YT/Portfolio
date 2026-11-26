@@ -1,15 +1,18 @@
 function enClick(elem) {
+    const isImg = elem.classList.contains("isIMG");
     const dejàOuvert = elem.classList.contains("active");
-    document.querySelectorAll(".clicable").forEach(e => e.classList.remove("active"));
-    if (!dejàOuvert) {
-        elem.classList.add("active");
+    if (!isImg){
+        document.querySelectorAll(".clicable").forEach(e => e.classList.remove("active"));
+        if (!dejàOuvert) {
+            elem.classList.add("active");
+        }
+        setTimeout(() => {
+            elem.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+        }, 10);
     }
-    setTimeout(() => {
-        elem.scrollIntoView({
-            behavior: "smooth",
-            block: "start"
-        });
-    }, 10);
 }
 
 document.addEventListener("DOMContentLoaded", () => {
