@@ -1,8 +1,5 @@
 function enClick(elem) {
-    const isImg = elem.classList.contains("isIMG");
     const dejàOuvert = elem.classList.contains("active");
-    if (!isImg){
-        document.querySelectorAll(".clicable").forEach(e => e.classList.remove("active"));
         if (!dejàOuvert) {
             elem.classList.add("active");
         }
@@ -12,9 +9,18 @@ function enClick(elem) {
                 block: "start"
             });
         }, 10);
-    }
 }
 
+function masquer(){
+    const btnmasquer = document.querySelector(".btn-masquer")
+    const projet = btnmasquer.parentElement
+    const dejàOuvert = elem.classList.contains("active");
+        if (!dejàOuvert) {
+            projet.classList.remove("active");
+        }
+}
+
+/*
 document.addEventListener("DOMContentLoaded", () => {
     // Sélectionne tous les liens qui entourent un joystick
     const links = document.querySelectorAll("a:has(.joystick)");
@@ -35,4 +41,4 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 });
-
+*/
