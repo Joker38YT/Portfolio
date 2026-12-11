@@ -71,16 +71,6 @@
     transition: all 0.3s ease;
 }
 
-.projet-img:active {
-    position: absolute;
-    height: 100%;
-    max-width: none;
-    max-height: none;
-    z-index: 10;
-    object-fit: cover;
-    margin-top: 0;
-    
-}
 
 .grid-2x2 {
       display: grid;
