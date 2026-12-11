@@ -124,7 +124,9 @@ body {
     align-items: center;
     margin-top: -70px;
     cursor: pointer;
+    transform-origin: 50% 75%;
 }
+
 
 .joystick .boule,
 .joystick .tige {
@@ -139,13 +141,11 @@ body {
     transform-origin: center calc(100% + 70px); 
 }
 
-.joystick-bleue.active .boule,
-.joystick-bleue.active .tige {
+.joystick-bleue:active  {
     transform: rotate(-10deg);
 }
 
-.joystick-rouge.active .boule,
-.joystick-rouge.active .tige {
+.joystick-rouge:active {
     transform: rotate(10deg);
 }
 
