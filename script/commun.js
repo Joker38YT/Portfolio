@@ -11,13 +11,10 @@ function enClick(elem) {
         }, 10);
 }
 
-function masquer(){
-    const btnmasquer = document.querySelector(".btn-masquer")
-    const projet = btnmasquer.parentElement
-    const dejàOuvert = elem.classList.contains("active");
-        if (!dejàOuvert) {
-            projet.classList.remove("active");
-        }
+function masquer(elem){
+    const projet = elem.parentElement;
+    console.log(projet)
+    projet.classList.remove("active");
 }
 
 /*
